@@ -48,6 +48,7 @@ export default function Projects() {
             <span>View all<br />on GitHub ↗</span>
           </a>
         </div>
+        <div className="projects-progress"><i /></div>
       </div>
     </section>
   );

@@ -5,6 +5,7 @@ import { About, Marquee, Stats } from "./Sections";
 import Projects from "./Projects";
 import Services, { Concepts } from "./Services";
 import Footer from "./Footer";
+import Process from "./Process";
 import useScrollAnimations from "@/hooks/useScrollAnimations";
 
 export default function Portfolio() {
@@ -14,6 +15,7 @@ export default function Portfolio() {
       <div className="preloader" aria-hidden="true">
         <span>HASNAIN<sup>®</sup></span>
         <div className="preloader-bar"><i /></div>
+        <span className="preloader-count">0%</span>
       </div>
       <Header />
       <main>
@@ -24,6 +26,7 @@ export default function Portfolio() {
         <Projects />
         <Services />
         <Concepts />
+        <Process />
       </main>
       <Footer />
     </>

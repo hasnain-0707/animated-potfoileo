@@ -13,6 +13,7 @@ export default function Footer() {
 
   return (
     <footer className="footer" id="contact">
+      <div className="blinds" aria-hidden="true">{Array.from({length:7}).map((_,i)=><i key={i} />)}</div>
       <p className="mono-label muted">( Contact )</p>
       <h2 className="footer-title">
         <span className="reveal-line">Let&apos;s build</span>

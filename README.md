@@ -8,6 +8,7 @@ inspired by the layout and motion style of trionn.com (original content and code
 - **React 18** — components
 - **GSAP + ScrollTrigger** — scroll animation (pin, scrub, horizontal gallery)
 - **Lenis** — smooth inertial scrolling
+- **Three.js** — real-time 3D hero object (rotates, scroll se spin hota hai)
 
 ## VS Code mein chalana
 1. Is folder ko VS Code mein open karo (`File > Open Folder`).

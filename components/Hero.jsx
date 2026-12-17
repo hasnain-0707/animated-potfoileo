@@ -1,5 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
+import dynamic from "next/dynamic";
+const ThreeObject = dynamic(() => import("./ThreeObject"), { ssr: false });
 
 const WORDS = ["Developer", "Creator", "Builder", "Designer"];
 
@@ -14,13 +16,7 @@ export default function Hero() {
   return (
     <section className="hero" id="home">
       <div className="hero-lines" aria-hidden="true" />
-      <div className="orbit-object" aria-hidden="true">
-        <div className="orbit-ring r1" /><div className="orbit-ring r2" /><div className="orbit-ring r3" />
-        <div className="core"><span>H</span><i className="ember" /></div>
-        {Array.from({ length: 14 }).map((_, i) => (
-          <i key={i} className="particle" style={{ "--x": `${(i * 37) % 100}%`, "--y": `${(i * 53) % 100}%`, "--d": `${i * 0.35}s` }} />
-        ))}
-      </div>
+      <div className="orbit-object"><ThreeObject /></div>
 
       <div className="hero-copy">
         <p className="mono-label hero-in">● Available for web projects</p>
